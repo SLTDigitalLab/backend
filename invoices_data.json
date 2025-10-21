@@ -1,0 +1,92 @@
+[
+  {
+    "InvoiceID": "6577",
+    "InvoiceDate": "31-Aug-2025",
+    "DueDate": "N/A",
+    "VendorName": "Q",
+    "CustomerName": "Sri Lanka Telecom PLC",
+    "CustomerAddress": "Lotus Road. P.O. Box 503. Colombo 01.",
+    "InvoiceTotal": "3,042,883.43",
+    "Timestamp": "2025-10-16T10:37:26.449063"
+  },
+  {
+    "InvoiceID": "202504087",
+    "InvoiceDate": "11-SEP-2025",
+    "DueDate": "N/A",
+    "VendorName": "SLMMOBITEL",
+    "CustomerName": "Sri Lanka Telecom Plc",
+    "CustomerAddress": "Sri Lanka Telecom HQ. Lotus Road, Colombo 01",
+    "InvoiceTotal": "196,053.69",
+    "Timestamp": "2025-10-16T10:52:11.672274"
+  },
+  {
+    "InvoiceID": "202504087",
+    "InvoiceDate": "11-SEP-2025",
+    "DueDate": "N/A",
+    "VendorName": "SLMMOBITEL",
+    "CustomerName": "Sri Lanka Telecom Plc",
+    "CustomerAddress": "Sri Lanka Telecom HQ. Lotus Road, Colombo 01",
+    "InvoiceTotal": "196,053.69",
+    "Timestamp": "2025-10-16T21:16:37.843372"
+  },
+  {
+    "InvoiceID": "#INV-001",
+    "InvoiceDate": "06/16/2015",
+    "DueDate": "07/07/2015",
+    "VendorName": "Dino Store",
+    "CustomerName": "Slate Rock and Gravel company",
+    "CustomerAddress": "222 Rocky Way",
+    "InvoiceTotal": null,
+    "Timestamp": "2025-10-16T21:24:07.366884"
+  },
+  {
+    "InvoiceID": "11473",
+    "InvoiceDate": "Mar. 14/2018",
+    "DueDate": "N/A",
+    "VendorName": "LUMBER and CONSTRUCTION SUPPLY, INC.",
+    "CustomerName": "Pitty. C",
+    "CustomerAddress": "Malanday Markena",
+    "InvoiceTotal": "5,895.00",
+    "Timestamp": "2025-10-16T21:25:19.352820"
+  },
+  {
+    "InvoiceID": "202504087",
+    "InvoiceDate": "11-SEP-2025",
+    "DueDate": "N/A",
+    "VendorName": "SLMMOBITEL",
+    "CustomerName": "Sri Lanka Telecom Plc",
+    "CustomerAddress": "Sri Lanka Telecom HQ. Lotus Road, Colombo 01",
+    "InvoiceTotal": "196,053.69",
+    "Timestamp": "2025-10-16T21:28:26.907134"
+  },
+  {
+    "InvoiceID": "202504087",
+    "InvoiceDate": "11-SEP-2025",
+    "DueDate": "N/A",
+    "VendorName": "SLMMOBITEL",
+    "CustomerName": "Sri Lanka Telecom Plc",
+    "CustomerAddress": "Sri Lanka Telecom HQ. Lotus Road, Colombo 01",
+    "InvoiceTotal": "196,053.69",
+    "Timestamp": "2025-10-16T21:32:54.291790"
+  },
+  {
+    "InvoiceID": "6577",
+    "InvoiceDate": "31-Aug-2025",
+    "DueDate": "N/A",
+    "VendorName": "Q",
+    "CustomerName": "Sri Lanka Telecom PLC",
+    "CustomerAddress": "Lotus Road. P.O. Box 503. Colombo 01.",
+    "InvoiceTotal": "3,042,883.43",
+    "Timestamp": "2025-10-16T21:37:20.403900"
+  },
+  {
+    "InvoiceID": "LUM/25/MKT/CW/020",
+    "InvoiceDate": "2025-07-18",
+    "DueDate": "N/A",
+    "VendorName": "LUMINEX",
+    "CustomerName": null,
+    "CustomerAddress": null,
+    "InvoiceTotal": "15,343.32",
+    "Timestamp": "2025-10-21T16:04:14.033377"
+  }
+]
